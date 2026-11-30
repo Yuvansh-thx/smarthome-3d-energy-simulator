@@ -35,3 +35,5 @@ Thumbs.db
 *.sln
 *.sw?
 public/assets/
+.vercel
+.env*
